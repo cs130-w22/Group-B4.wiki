@@ -1,0 +1,3 @@
+![image](https://user-images.githubusercontent.com/55225907/156265296-a953fac4-e724-4496-922c-86272fd51ed1.png)
+
+This is the sign up page where you can create your account. All the information on the leftmost column is required. The rightmost column allows you to put predefined classes and affiliations you are a part of as well as your interests. This will be the criteria in which we match you with other students who share similar classes, affiliations, and interests as you.
