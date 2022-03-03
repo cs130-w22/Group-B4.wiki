@@ -1,4 +1,5 @@
-![image](https://user-images.githubusercontent.com/55225907/156272060-76678f19-9c13-4144-a51c-a6f9c169897c.png)
+
+![Screen Shot 2022-03-02 at 6 58 37 PM](https://user-images.githubusercontent.com/52838249/156490386-d0490623-f56e-4924-99c2-480c595243cb.png)
 
 This is the explore page which you will be redirected to either from the login page or the sign up page. On this page, you can check out other users that share similar interests as you! You will see that your interest, class, and affiliation tags have been populated in the filter bar on the left. You can remove and add tags in this menu to customize your search of other users. You also have the ability to modify your personal information through the profile button and go to the chat menu, both found on the top right of your screen. 
 
