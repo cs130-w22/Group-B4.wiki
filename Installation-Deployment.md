@@ -8,5 +8,5 @@ Some installations you may have run in your environment:
 * npm install express
 * npm install --save-dev jest
 * npm install react-cookie
-* npm install react react-dom
+* npm install react react-dom\n
 Note that these are just a couple examples of the needed installations. To see a full list of our project's dependencies and their respective versions, check out the package.json file: https://github.com/cs130-w22/Group-B4/blob/main/flannel/package.json
